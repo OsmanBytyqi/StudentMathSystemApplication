@@ -79,7 +79,7 @@ The system uses a **Shunting Yard algorithm** to convert infix notation to Rever
    dotnet run
    ```
 
-3. Open your browser and navigate to the URL shown in the console 
+3. Open your browser and navigate to the URL shown in the console
 
 4. The web interface provides:
    - **Teacher Section**: Upload XML exam files
@@ -97,7 +97,7 @@ The system uses a **Shunting Yard algorithm** to convert infix notation to Rever
    dotnet run
    ```
 
-3. The API will be available at the URL shown in the console. In development mode, OpenAPI documentation is available at `/openapi/v1.json`
+3. The API will be available at the URL shown in the console.
 
 ### Option 3: Run from Solution Root
 
@@ -150,7 +150,7 @@ The system expects XML files in the following format:
 
 Uploads and processes an XML exam file.
 
-**Request**: 
+**Request**:
 - Content-Type: `application/xml` or `text/xml`
 - Body: XML content as string
 
@@ -272,7 +272,4 @@ This is a clean architecture example project. When extending:
 3. Add infrastructure implementations in `StudentMathSystem.Infrastructure`
 4. Create UI endpoints in `StudentMathSystem.Web` or API endpoints in `StudentMathSystem.Api`
 
-## License
-
-This project is provided as-is for educational and demonstration purposes.
 
