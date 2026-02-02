@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "+i4/UfwvTk0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ccc\\Desktop\\Personal\\StudentMathSystem\\StudentMathSystem.Api\\StudentMathSystem.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ccc\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.8\\microsoft.aspnetcore.openapi.9.0.8.nupkg.sha512",
+    "C:\\Users\\ccc\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

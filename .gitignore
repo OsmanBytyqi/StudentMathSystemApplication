@@ -1,0 +1,52 @@
+.vs/
+
+# Build artifacts
+bin/
+obj/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.ntvs*
+*.njsproj
+*.vspscc
+*.vssscc
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Rider IDE
+.idea/
+
+# ASP.NET Core
+appsettings.Development.json
+wwwroot/lib/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# Logs
+*.log
+logs/
+
+# Test results
+TestResults/
+*.trx
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# DotCover / ReSharper
+*.dotCover
+*.DotSettings.user
+
+# Publish output
+publish/
