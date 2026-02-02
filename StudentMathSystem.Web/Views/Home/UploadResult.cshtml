@@ -1,0 +1,45 @@
+@model StudentMathSystem.Web.Models.ExamUploadResultViewModel
+
+@{
+    ViewData["Title"] = "Upload Result";
+}
+
+<h2>Upload Result</h2>
+
+<p>
+    <strong>Teacher ID:</strong> @Model.TeacherId
+</p>
+
+@if (Model.Exams.Count == 0)
+{
+    <div class="alert alert-info">
+        No exams were found in the uploaded XML.
+    </div>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Student ID</th>
+                <th>Exam ID</th>
+                <th>Total Tasks</th>
+                <th>Correct Tasks</th>
+            </tr>
+        </thead>
+        <tbody>
+        @foreach (var exam in Model.Exams)
+        {
+            <tr>
+                <td>@exam.StudentId</td>
+                <td>@exam.ExamId</td>
+                <td>@exam.TotalTasks</td>
+                <td>@exam.CorrectTasks</td>
+            </tr>
+        }
+        </tbody>
+    </table>
+}
+
+<a asp-action="Index" asp-controller="Home" class="btn btn-link">Back</a>
+

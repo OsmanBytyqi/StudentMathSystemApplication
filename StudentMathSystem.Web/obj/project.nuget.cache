@@ -1,8 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "Wmf2PuRL8sE=",
+  "dgSpecHash": "8x42VS7ajBc=",
   "success": true,
   "projectFilePath": "C:\\Users\\ccc\\Desktop\\Personal\\StudentMathSystem\\StudentMathSystem.Web\\StudentMathSystem.Web.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\ccc\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.2\\microsoft.extensions.dependencyinjection.abstractions.10.0.2.nupkg.sha512"
+  ],
   "logs": []
 }

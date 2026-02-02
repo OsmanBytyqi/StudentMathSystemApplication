@@ -2,6 +2,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\StudentMathSystem.Application\StudentMathSystem.Application.csproj" />
+    <ProjectReference Include="..\StudentMathSystem.Infrastructure\StudentMathSystem.Infrastructure.csproj" />
   </ItemGroup>
 
   <PropertyGroup>

@@ -1,8 +1,49 @@
-﻿@{
+@{
     ViewData["Title"] = "Home Page";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="row">
+    <div class="col-md-6">
+        <h2>Teacher &mdash; Upload Exam XML</h2>
+        <p class="text-muted">
+            Upload an aggregated XML file containing exams for one or more students.
+        </p>
+
+        <form asp-action="UploadExamXml" asp-controller="Home" method="post" enctype="multipart/form-data">
+            <div class="mb-3">
+                <label for="xmlFile" class="form-label">Exam XML file</label>
+                <input type="file" class="form-control" id="xmlFile" name="xmlFile" accept=".xml" />
+            </div>
+            <button type="submit" class="btn btn-primary">Upload and Grade</button>
+        </form>
+
+        @if (!ViewData.ModelState.IsValid)
+        {
+            <div class="alert alert-danger mt-3">
+                @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+                {
+                    <div>@error.ErrorMessage</div>
+                }
+            </div>
+        }
+    </div>
+
+    <div class="col-md-6">
+        <h2>Student &mdash; View Exam Analytics</h2>
+        <p class="text-muted">
+            After your teacher uploads and processes your exam, you can see which tasks are correct.
+        </p>
+
+        <form asp-action="StudentExam" asp-controller="Home" method="get">
+            <div class="mb-3">
+                <label for="studentId" class="form-label">Student ID</label>
+                <input type="text" class="form-control" id="studentId" name="studentId" />
+            </div>
+            <div class="mb-3">
+                <label for="examId" class="form-label">Exam ID</label>
+                <input type="text" class="form-control" id="examId" name="examId" />
+            </div>
+            <button type="submit" class="btn btn-secondary">View Exam</button>
+        </form>
+    </div>
 </div>

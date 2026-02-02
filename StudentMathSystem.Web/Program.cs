@@ -1,7 +1,10 @@
+using StudentMathSystem.Infrastructure;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+builder.Services.AddStudentMathSystem();
 
 var app = builder.Build();
 

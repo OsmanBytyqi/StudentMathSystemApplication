@@ -1,0 +1,60 @@
+@model StudentMathSystem.Web.Models.StudentExamViewModel
+
+@{
+    ViewData["Title"] = "Student Exam Analytics";
+}
+
+<h2>Student Exam Analytics</h2>
+
+@if (ViewData["NotFound"] as bool? == true)
+{
+    <div class="alert alert-warning">
+        Exam not found. Please verify the student ID and exam ID.
+    </div>
+}
+else if (Model is null)
+{
+    <div class="alert alert-info">
+        Please provide a student ID and exam ID from the home page to view analytics.
+    </div>
+}
+else
+{
+    <p>
+        <strong>Student ID:</strong> @Model.StudentId<br />
+        <strong>Exam ID:</strong> @Model.ExamId<br />
+        <strong>Teacher ID:</strong> @Model.TeacherId
+    </p>
+
+    <p>
+        <strong>Score:</strong> @Model.CorrectTasks / @Model.TotalTasks correct
+    </p>
+
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Task ID</th>
+                <th>Task</th>
+                <th>Student Result</th>
+                <th>Correct Result</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+        @foreach (var task in Model.Tasks)
+        {
+            var rowClass = task.IsCorrect ? "table-success" : "table-danger";
+            <tr class="@rowClass">
+                <td>@task.TaskId</td>
+                <td>@task.LeftExpression = @task.StudentResult</td>
+                <td>@task.StudentResult</td>
+                <td>@task.CorrectResult</td>
+                <td>@(task.IsCorrect ? "Correct" : "Incorrect")</td>
+            </tr>
+        }
+        </tbody>
+    </table>
+}
+
+<a asp-action="Index" asp-controller="Home" class="btn btn-link">Back</a>
+
